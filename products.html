@@ -1,1 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop Cosmetics | Nhorjanene Beauty</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body data-page="products">
+
+  <div id="site-header"></div>
+
+  <main>
+
+    <section class="page-hero compact-hero">
+      <div class="container centered">
+        <span class="eyebrow">THE BEAUTY COLLECTION</span>
+        <h1>Find Your Perfect <em>Glow.</em></h1>
+        <p>
+          Explore makeup, skincare, hair care, body care and more,
+          and add your favorites to your beauty bag.
+        </p>
+      </div>
+    </section>
+
+    <section class="section shop-section">
+      <div class="container">
+
+        <div class="shop-toolbar">
+          <div class="shop-search">
+            <span aria-hidden="true">⌕</span>
+            <input type="search"
+                   id="catalog-search"
+                   placeholder="Search all beauty products..."
+                   aria-label="Search products">
+          </div>
+
+          <select id="sort-products" aria-label="Sort products">
+            <option value="default">Featured</option>
+            <option value="newest">Newest</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+
+        <div class="filter-buttons" id="category-filters">
+          <button class="filter-btn active" data-category="all">
+            View All Products
+          </button>
+
+          <button class="filter-btn" data-category="makeup">
+            Makeup
+          </button>
+
+          <button class="filter-btn" data-category="skincare">
+            Skincare
+          </button>
+
+          <button class="filter-btn" data-category="hair-care">
+            Hair Care
+          </button>
+
+          <button class="filter-btn" data-category="body-care">
+            Body Care
+          </button>
+
+          <button class="filter-btn" data-category="lip-care">
+            Lip Care
+          </button>
+
+          <button class="filter-btn" data-category="makeup-accessories">
+            Makeup Accessories
+          </button>
+
+          <button class="filter-btn" data-category="fragrance-self-care">
+            Fragrance &amp; Self-Care
+          </button>
+
+          <button class="filter-btn" data-category="lashes">
+            Lashes &amp; Eyelashes
+          </button>
+        </div>
+
+        <div class="filter-buttons legacy-filters"
+             aria-label="Makeup subcategories">
+
+          <button class="filter-btn" data-category="face">
+            Face Makeup
+          </button>
+
+          <button class="filter-btn" data-category="eyes">
+            Eye Makeup
+          </button>
+
+          <button class="filter-btn" data-category="lips">
+            Lip Products
+          </button>
+
+          <button class="filter-btn" data-category="essentials">
+            Makeup Essentials
+          </button>
+        </div>
+
+        <p class="catalog-notice">
+          New collection prices are editable samples.
+          New product images are illustrative packaging concepts;
+          confirm actual product details before ordering.
+        </p>
+
+        <div class="catalog-heading">
+          <h2>Our Collection</h2>
+          <span id="product-count" aria-live="polite">
+            Loading products…
+          </span>
+        </div>
+
+        <!-- LASHES SLIDER NAVIGATION -->
+
+        <div class="lashes-controls" id="lashes-controls" hidden>
+
+          <p id="lashes-hint">
+            Swipe or scroll to explore the collection.
+          </p>
+
+          <div class="lashes-nav"
+               role="group"
+               aria-label="Lash collection navigation">
+
+            <button type="button"
+                    id="lashes-prev"
+                    aria-label="Previous lash products"
+                    aria-controls="all-products"
+                    disabled>
+              ←
+            </button>
+
+            <button type="button"
+                    id="lashes-next"
+                    aria-label="Next lash products"
+                    aria-controls="all-products"
+                    disabled>
+              →
+            </button>
+
+          </div>
+        </div>
+
+        <!-- PRODUCT CARDS -->
+
+        <div id="all-products" class="product-grid"></div>
+
+        <div id="no-products" class="empty-state" hidden>
+          <h3>No products found</h3>
+          <p>Try another search or select a different category.</p>
+
+          <button class="btn btn-primary" id="clear-filters">
+            Show All Products
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="shop-bottom-banner">
+      <div class="container centered">
+        <span class="eyebrow">YOUR BEAUTY, YOUR CHOICE</span>
+        <h2>Every Shade Tells a Story.</h2>
+        <p>Choose the colors that feel most like you.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+</body>
+</html>
