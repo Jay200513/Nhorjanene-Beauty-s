@@ -264,7 +264,7 @@ function createNewProduct(
     name: name,
     category: category,
     price: price,
-    image: "new-products/" + id + ".png",
+    image: id + ".png",
     description: description,
 
     details:
